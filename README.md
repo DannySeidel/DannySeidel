@@ -9,11 +9,6 @@
 
 <br>
 <br>
-<a href="https://github.com/DannySeidel">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DannySeidel&theme=dark&hide_border=true" />
-</a>
-
-<br>
 <a href="https://github.com/DannySeidel?tab=repositories">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DannySeidel&langs_count=6&theme=dark&layout=compact&hide_border=true" />
 </a>
