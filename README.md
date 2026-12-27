@@ -17,9 +17,16 @@ I'm an iOS-focused full-stack developer who enjoys building polished, user-first
 ## Tools I like
 
 <p>
-  <img src="https://skillicons.dev/icons?i=swift,apple&perline=2" alt="Swift and Apple platforms" />
-  <img src="https://cdn.simpleicons.org/raycast" width="48" height="48" alt="Raycast" />
-  <img src="https://skillicons.dev/icons?i=notion,ts,npm,react,py,aws,git&perline=7" alt="Notion, TypeScript, npm, React, Python, AWS, and Git" />
+  <a href="https://swift.org/" title="Swift"><img src="https://skillicons.dev/icons?i=swift" width="48" height="48" alt="Swift" /></a>
+  <a href="https://developer.apple.com/" title="Apple Developer"><img src="https://skillicons.dev/icons?i=apple" width="48" height="48" alt="Apple platforms" /></a>
+  <a href="https://www.raycast.com/" title="Raycast"><img src="https://cdn.simpleicons.org/raycast" width="48" height="48" alt="Raycast" /></a>
+  <a href="https://www.notion.so/" title="Notion"><img src="https://skillicons.dev/icons?i=notion" width="48" height="48" alt="Notion" /></a>
+  <a href="https://www.typescriptlang.org/" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" /></a>
+  <a href="https://www.npmjs.com/" title="npm"><img src="https://skillicons.dev/icons?i=npm" width="48" height="48" alt="npm" /></a>
+  <a href="https://react.dev/" title="React"><img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" /></a>
+  <a href="https://www.python.org/" title="Python"><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" /></a>
+  <a href="https://aws.amazon.com/" title="AWS"><img src="https://skillicons.dev/icons?i=aws" width="48" height="48" alt="AWS" /></a>
+  <a href="https://git-scm.com/" title="Git"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" /></a>
 </p>
 
 ## Outside of code
