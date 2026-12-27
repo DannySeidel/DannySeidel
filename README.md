@@ -20,6 +20,7 @@ I'm an iOS-focused full-stack developer who enjoys building polished, user-first
   <a href="https://swift.org/" title="Swift"><img src="https://skillicons.dev/icons?i=swift" width="48" height="48" alt="Swift" /></a>
   <a href="https://developer.apple.com/" title="Apple Developer"><img src="https://skillicons.dev/icons?i=apple" width="48" height="48" alt="Apple platforms" /></a>
   <a href="https://www.raycast.com/" title="Raycast"><img src="https://cdn.simpleicons.org/raycast" width="48" height="48" alt="Raycast" /></a>
+  <a href="https://ardia.dev/" title="Ardia"><img src="https://ardia.dev/press/ardia-mark-colour.svg" width="48" height="48" alt="Ardia" /></a>
   <a href="https://www.notion.so/" title="Notion"><img src="https://skillicons.dev/icons?i=notion" width="48" height="48" alt="Notion" /></a>
   <a href="https://www.typescriptlang.org/" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" /></a>
   <a href="https://www.npmjs.com/" title="npm"><img src="https://skillicons.dev/icons?i=npm" width="48" height="48" alt="npm" /></a>
